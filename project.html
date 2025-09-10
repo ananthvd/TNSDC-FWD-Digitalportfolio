@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Task Manager — Project</title>
+  <link rel="stylesheet" href="project-style.css" />
+  <script defer src="project-script.js"></script>
+</head>
+<body>
+  <header class="proj-header">
+    <div class="container">
+      <h1>Task Manager</h1>
+      <p class="tagline">A lightweight task manager — add, edit, complete, delete. Built with vanilla JS.</p>
+      <a class="btn small" href="index.html">← Back to Portfolio</a>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <section class="app-panel">
+      <h2>Your Tasks</h2>
+
+      <form id="task-form" class="task-form">
+        <input id="task-input" type="text" placeholder="Add a new task..." required maxlength="120" />
+        <button type="submit" class="btn">Add Task</button>
+      </form>
+
+      <div class="controls">
+        <input id="search" placeholder="Search tasks..." />
+        <select id="filter">
+          <option value="all">All</option>
+          <option value="active">Active</option>
+          <option value="completed">Completed</option>
+        </select>
+      </div>
+
+      <ul id="task-list" class="task-list"></ul>
+
+      <div class="stats" id="stats">No tasks yet</div>
+    </section>
+
+    <aside class="doc-panel">
+      <h3>Project Details</h3>
+      <dl>
+        <dt>Problem Statement</dt>
+        <dd>Students often need a simple tool to track tasks and practice full-stack fundamentals via a small JS app.</dd>
+
+        <dt>Overview</dt>
+        <dd>This Task Manager is a single-page app (no backend) that stores tasks in localStorage and supports CRUD operations.</dd>
+
+        <dt>End Users</dt>
+        <dd>Students, learners, and anyone wanting a minimal to-do list for daily tasks.</dd>
+
+        <dt>Tools & Technologies</dt>
+        <dd>HTML, CSS, JavaScript (ES6), localStorage.</dd>
+
+        <dt>Features</dt>
+        <dd>- Add/Edit/Delete tasks<br>- Mark complete/active<br>- Search + filter<br>- Persistent storage (localStorage)</dd>
+
+        <dt>GitHub</dt>
+        <dd><a href="https://github.com/ananthvd/TNSDC-FWD-Digitalportfolio" target="_blank" rel="noopener">GitHub link for this project</a></dd>
+      </dl>
+
+      <h4>Screenshots</h4>
+      <div class="screenshots">
+        <!-- Replace these with real screenshots or keep as placeholders -->
+        <img src="screeshot1.JPG" alt="screenshot 1" />
+        <img src="screenshot2.JPG" alt="screenshot 2" />
+      </div>
+
+      <h4>Conclusion</h4>
+      <p>Small app to demonstrate essential JS CRUD, DOM manipulation and persistence. Easy to extend into a full app.</p>
+    </aside>
+  </main>
+
+  <footer class="proj-footer">
+    <div class="container">
+      <p>&copy; 2025 Ananth — Task Manager Project</p>
+    </div>
+  </footer>
+</body>
+</html>
